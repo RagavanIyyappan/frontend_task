@@ -1,0 +1,103 @@
+.app {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 12px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.speed {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.counter {
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #f2f2f2;
+}
+
+.bars {
+  height: 320px;
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 14px;
+  background: white;
+}
+
+.barWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 24px;
+}
+
+.bar {
+  width: 100%;
+  border-radius: 6px;
+  transition: height 0.2s linear;
+}
+
+.barLabel {
+  font-size: 11px;
+  margin-top: 6px;
+  color: #444;
+}
+
+/* Colors */
+.blue { background: #1e88e5; }  /* Unsorted */
+.red { background: #e53935; }   /* Comparing */
+.green { background: #43a047; } /* Sorted */
+
+/* optional small outline during swap */
+.swap {
+  outline: 2px solid #111;
+}
+
+.legend {
+  margin-top: 14px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+.dot.blue { background: #1e88e5; }
+.dot.red { background: #e53935; }
+.dot.green { background: #43a047; }
